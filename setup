@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+
+. ./bin/preinstall.sh
+
+. ./bin/terminal-tools.sh
+. ./bin/ghostty.sh
+. ./bin/dotfiles.sh
+. ./bin/vscode.sh
+. ./bin/eza.sh
+. ./bin/starship.sh
+. ./bin/topgrade.sh
+. ./bin/install-zsh.sh
+. ./bin/install-github.sh
+. ./bin/install-gui-apps.sh
+. ./bin/install-vm.sh
