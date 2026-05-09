@@ -13,3 +13,4 @@
 . ./bin/install-github.sh
 . ./bin/install-gui-apps.sh
 . ./bin/install-vm.sh
+. ./bin/snapshots.sh
